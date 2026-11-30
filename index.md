@@ -11,7 +11,7 @@ Gathering extensive information on prints of sacred music has been a wish of the
 
 <div class="columns">
   <div class="column is-two-fifths">
-      <img src="./images/psmd.png"/>
+      <img src="{{ '/images/psmd.png' | relative_url }}" alt="Printed Sacred Music"/>
   </div>
   <div class="column is-justify-content-center">
     <div class="box">
