@@ -57,8 +57,8 @@ Paolo Vittorelli
 
 #### How to cite PSMD
 
-*Printed Sacred Music Database – Printed Sacred Music in Europe 1500-1800.* Published: 2014 [online] http://www.printed-sacred-music.org DOI: 10.5448/RISM-d-lib-001 (last update: dd.mm.yyyy)
+*Printed Sacred Music Database – Printed Sacred Music in Europe 1500-1800.* Published: 2014 [online] https://www.printed-sacred-music.org DOI: 10.5448/RISM-d-lib-001 (last update: dd.mm.yyyy)
 
 #### Contacts
 
-psmd@rism-ch.org
+[psmd@rism-ch.org](mailto:psmd@rism-ch.org)
